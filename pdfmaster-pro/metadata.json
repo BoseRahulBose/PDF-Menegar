@@ -1,0 +1,6 @@
+{
+  "name": "PDFMaster Pro",
+  "description": "All-in-one PDF suite with real backend processing: Word to PDF, PDF to Word, Merge, Compress, Optimize, Image to PDF, and structured PDF editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
